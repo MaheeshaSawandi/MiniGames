@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pop & Bonk</title>
+    <link rel="stylesheet" href="pop.css" />
+  </head>
+  <body>
+    <div id="overlay">
+      <div class="popup">
+        <h2>Instructions</h2>
+        <p>
+          Tap on the mole to score points.<br />Tap on a bomb ends the game!
+        </p>
+        <button onclick="closeInstructions()">Close</button>
+      </div>
+    </div>
+
+    <h1 class="scoree">POP & BONK</h1>
+    <h1 class="score">SCORE: <span id="score">00</span></h1>
+    <div style="height: 25px;"></div>
+
+    <div class="buttons">
+      <button onclick="startGame()">Start</button>
+      <button onclick="showInstructions()">Instructions</button>
+      <button onclick="stopGame()">Stop</button>
+    </div>
+
+    <div class="board">
+      <div class="hole"></div>
+      <div class="hole"></div>
+      <div class="hole"></div>
+      <div class="hole"></div>
+      <div class="hole"></div>
+      <div class="hole"></div>
+      <div class="hole"></div>
+      <div class="hole"></div>
+      <div class="hole"></div>
+    </div>
+
+    <div class="cursor"></div>
+    <script src="pop.js"></script>
+  </body>
+</html>
